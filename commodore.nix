@@ -4,13 +4,13 @@
   poetry2nix,
   git ? pkgs.git,
 }: let
-  version = "1.35.1";
+  version = "1.36.0";
 
   src = fetchFromGitHub {
     owner = "projectsyn";
     repo = "commodore";
     rev = "v${version}";
-    hash = "sha256-EhvIdF2yyoWXeHirukGbMe1SSY7q0Oeu+MQQC2E85hM=";
+    hash = "sha256-BJYcyG7fhU0dqoG7cLM9TW4NoXQgAS8Xxs9iIIJOpDA=";
   };
 
   # Upstream's pyproject.toml is written for poetry >= 2 (PEP-621 [project]
