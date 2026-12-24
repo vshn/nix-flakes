@@ -4,18 +4,18 @@
 }:
 pkgs.buildGoLatestModule rec {
   pname = "kharon";
-  version = "2.0.2";
+  version = "2.1.0";
   owner = "vshn";
 
   src = fetchFromGitHub {
     owner = owner;
     repo = pname;
     rev = "v${version}";
-    hash = "sha256-U4Zxpk40cc67DoYbo3kLLKeFWFtFEbIhCfl2P8S+Bx0=";
+    hash = "sha256-Ocd5Zdx+C+VLjSkyb/CuP84ImEcAXwlQfdVf2/Y4Wsk=";
   };
 
   proxyVendor = true;
-  vendorHash = "sha256-0wiGyW+9fu+Sd/ymsIvHmkF5C87y5XbdpI3a4vjaofs=";
+  vendorHash = "sha256-yboYRkzORyWegoOXNEBUt4QAk2U4LScgLgLrCOlECvY=";
 
   subPackages = ["."];
 
